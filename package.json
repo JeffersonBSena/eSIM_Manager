@@ -1,0 +1,16 @@
+{
+  "name": "esim-manager",
+  "version": "1.0.0",
+  "description": "eSIM QR Code Management System for FWA 4G",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "qrcode": "^1.5.4"
+  }
+}
